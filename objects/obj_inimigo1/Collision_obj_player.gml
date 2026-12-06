@@ -4,4 +4,5 @@ if (bateu == false){
 	speed = 10
 	show_message("vida")
 	alarm[1] = 60
+	global.vida -= 25
 }
