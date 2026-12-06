@@ -4,4 +4,5 @@ if (bateu == false){
 	speed = 10
 	bateu = true
 	alarm[1] = 30
+	hit += 1
 }
