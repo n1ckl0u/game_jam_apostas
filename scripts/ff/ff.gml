@@ -1,0 +1,1 @@
+global.colide = [obj_parede]

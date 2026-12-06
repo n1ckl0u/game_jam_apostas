@@ -1,2 +1,4 @@
-direction = obj_martelo.direction
-speed = 9
+if (toque = false){
+	direction = obj_martelo.direction
+	speed = 9
+}

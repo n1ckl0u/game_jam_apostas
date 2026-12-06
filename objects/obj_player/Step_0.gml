@@ -2,16 +2,33 @@ var _d = keyboard_check(ord("D"))
 var _a = keyboard_check(ord("A"))
 var _s = keyboard_check(ord("S"))
 var _w = keyboard_check(ord("W"))
-if (_d){
-	x += (_d - _a) *vel
+if position_meeting(x, y, obj_parede)
+{
+	lerrp = 5
+	toque = true
+}
+else
+{	lerrp = 0.06
+	toque = false
+}
+if (_d)
+{
+	move_and_collide(vel, 0, global.colide)
+}
+if (_a)
+{
+	move_and_collide(-vel, 0, global.colide)
+
+}
+if (_w)
+{
+	move_and_collide(0, -vel, global.colide)
 }
 if (_s){
-	y += (_s - _w) *vel
+	move_and_collide(0, vel, global.colide)
 }
-if (_w){
-	y += (_s - _w) *vel
-}
-if (_a){
-	x += (_d - _a) *vel
-}
-speed = lerp(speed, 0, 0.06)
+
+
+	speed = lerp(speed, 0, lerrp)
+
+//move_and_collide(velh, velv, global.colide)
