@@ -1,2 +1,2 @@
-instance_create_layer(x, y, "martelo", obj_tiro)
+instance_create_layer(x, y, "Instances", obj_tiro)
 alarm[0] = 120
