@@ -5,4 +5,5 @@ if (bateu == false){
 	bateu = true
 	alarm[1] = 30
 	hit += 1
+	alarm[0] = 60
 }
