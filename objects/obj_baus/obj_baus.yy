@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_baus",
+    "path":"sprites/spr_baus/spr_baus.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

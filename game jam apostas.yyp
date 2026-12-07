@@ -77,8 +77,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_inicio","path":"rooms/rm_inicio/rm_inicio.yy",},},
     {"roomId":{"name":"rm_testes","path":"rooms/rm_testes/rm_testes.yy",},},
+    {"roomId":{"name":"rm_inicio","path":"rooms/rm_inicio/rm_inicio.yy",},},
     {"roomId":{"name":"rm_sala2","path":"rooms/rm_sala2/rm_sala2.yy",},},
     {"roomId":{"name":"rm_sala3","path":"rooms/rm_sala3/rm_sala3.yy",},},
     {"roomId":{"name":"rm_baus","path":"rooms/rm_baus/rm_baus.yy",},},

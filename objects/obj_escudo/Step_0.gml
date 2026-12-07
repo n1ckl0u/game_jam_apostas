@@ -6,3 +6,12 @@ if (global.armas == 2)	{
 		y = obj_player.y + 30
 	}
 }
+else{
+	instance_destroy()
+}
+if (global.gasto >= 5){
+	global.escudo = false
+	global.armas = 1
+	
+	instance_destroy()
+}

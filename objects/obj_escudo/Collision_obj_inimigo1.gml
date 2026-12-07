@@ -1,0 +1,1 @@
+global.gasto += 1
