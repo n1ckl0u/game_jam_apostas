@@ -1,2 +1,3 @@
-global.vida -= 10
-instance_destroy()
+
+	global.vida -= 10
+	instance_destroy()

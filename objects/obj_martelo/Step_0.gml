@@ -1,9 +1,14 @@
-image_angle = point_direction(x, y, mouse_x, mouse_y)
-x =  obj_player.x
-y = obj_player.y + 30
-direction = image_angle
+if (global.armas == 1){
+	image_angle = point_direction(x, y, mouse_x, mouse_y)
+	x =  obj_player.x
+	y = obj_player.y + 30
+	direction = image_angle
 
-	xx = obj_player.x
-	yy = obj_player.y + 30
+		xx = obj_player.x
+		yy = obj_player.y + 30
 
-speed = lerp(speed, 0, lerrp)
+	speed = lerp(speed, 0, lerrp)
+}
+else{
+	instance_destroy()
+}

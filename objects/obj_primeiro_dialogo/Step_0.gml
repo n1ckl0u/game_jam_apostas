@@ -1,7 +1,7 @@
 if (mensagem == 0){ //primeiro dialogo
 	if (fala == 1)
 	{
-		dialogo = "hello"
+		dialogo = "hello [press space]"
 	}
 	if (fala == 2)
 	{
@@ -32,7 +32,7 @@ if (mensagem == 1){ //segundo dialogo
 	
 if (mensagem == 2){ //terceiro dialogo
 	if (fala == 1){
-		dialogo = "you have compleated the dungeon, thanks for playin..."
+		dialogo = "you have compleated the dungeo... [press space]"
 	}
 	if (fala == 2){
 		dialogo = "wait a second..."

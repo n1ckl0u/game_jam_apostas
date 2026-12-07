@@ -1,5 +1,6 @@
 if (bateu == false){
-
+	global.efeito = sprite_index
+	instance_create_layer(x, y, "Instances", obj_efeito)
 	direction = !direction
 	speed = 10
 	bateu = true
