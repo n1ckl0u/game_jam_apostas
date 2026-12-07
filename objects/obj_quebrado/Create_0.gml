@@ -1,4 +1,4 @@
-if (instance_exists(obj_quebravel))
+if (instance_exists(global.inst))
 {
 	image_xscale = global.inst.image_xscale 
 	image_yscale = global.inst.image_yscale
