@@ -7,7 +7,6 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_43E580C5","path":"rooms/rm_sala2/rm_sala2.yy",},
-    {"name":"inst_192EFE0","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_32B326B","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_595BDC91","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_54BE68C9","path":"rooms/rm_sala2/rm_sala2.yy",},
@@ -15,11 +14,12 @@
     {"name":"inst_1DDF4E05","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_222206D2","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_57856863","path":"rooms/rm_sala2/rm_sala2.yy",},
+    {"name":"inst_7E78D490","path":"rooms/rm_sala2/rm_sala2.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_192EFE0","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_192EFE0","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":320.0,},
+        {"$GMRInstance":"v4","%Name":"inst_7E78D490","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7E78D490","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.5,"scaleY":3.5,"x":128.0,"y":288.0,},
         {"$GMRInstance":"v4","%Name":"inst_43E580C5","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_43E580C5","objectId":{"name":"obj_porta","path":"objects/obj_porta/obj_porta.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_porta","path":"objects/obj_porta/obj_porta.yy",},"propertyId":{"name":"destino","path":"objects/obj_porta/obj_porta.yy",},"resource":{"name":"rm_inicio","path":"rooms/rm_inicio/rm_inicio.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"rm_inicio",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.5,"x":-32.0,"y":368.0,},

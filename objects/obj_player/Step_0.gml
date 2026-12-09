@@ -12,11 +12,12 @@ else
 	toque = false
 }
 if (_d)
-{
+{	
+	image_xscale = xscale
 	move_and_collide(vel, 0, global.colide)
 }
 if (_a)
-{
+{	image_xscale = -xscale
 	move_and_collide(-vel, 0, global.colide)
 
 }

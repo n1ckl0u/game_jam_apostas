@@ -5,11 +5,35 @@
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
-  "instanceCreationOrder":[],
+  "instanceCreationOrder":[
+    {"name":"inst_6E4B71E","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_1BCFF548","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_63861EAA","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_86EB01","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_10B47580","path":"rooms/rm_loja/rm_loja.yy",},
+  ],
   "isDnd":false,
   "layers":[
-    {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
+        {"$GMRInstance":"v4","%Name":"inst_6E4B71E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6E4B71E","objectId":{"name":"obj_compravel","path":"objects/obj_compravel/obj_compravel.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_compravel","path":"objects/obj_compravel/obj_compravel.yy",},"propertyId":{"name":"sprite","path":"objects/obj_compravel/obj_compravel.yy",},"resource":{"name":"spr_escudo","path":"sprites/spr_escudo/spr_escudo.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_escudo",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":384.0,"y":256.0,},
+        {"$GMRInstance":"v4","%Name":"inst_1BCFF548","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1BCFF548","objectId":{"name":"obj_compravel","path":"objects/obj_compravel/obj_compravel.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_compravel","path":"objects/obj_compravel/obj_compravel.yy",},"propertyId":{"name":"sprite","path":"objects/obj_compravel/obj_compravel.yy",},"resource":{"name":"spr_arco","path":"sprites/spr_arco/spr_arco.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_arco",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_compravel","path":"objects/obj_compravel/obj_compravel.yy",},"propertyId":{"name":"produto","path":"objects/obj_compravel/obj_compravel.yy",},"resource":{"name":"obj_arco","path":"objects/obj_arco/obj_arco.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"obj_arco",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":640.0,"y":256.0,},
+        {"$GMRInstance":"v4","%Name":"inst_63861EAA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_63861EAA","objectId":{"name":"obj_compravel","path":"objects/obj_compravel/obj_compravel.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_compravel","path":"objects/obj_compravel/obj_compravel.yy",},"propertyId":{"name":"sprite","path":"objects/obj_compravel/obj_compravel.yy",},"resource":{"name":"spr_maior_martelo","path":"sprites/spr_maior_martelo/spr_maior_martelo.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_maior_martelo",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_compravel","path":"objects/obj_compravel/obj_compravel.yy",},"propertyId":{"name":"produto","path":"objects/obj_compravel/obj_compravel.yy",},"resource":{"name":"obj_escudo","path":"objects/obj_escudo/obj_escudo.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"obj_escudo",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":896.0,"y":256.0,},
+        {"$GMRInstance":"v4","%Name":"inst_86EB01","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_86EB01","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.5,"scaleY":3.5,"x":608.0,"y":576.0,},
+        {"$GMRInstance":"v4","%Name":"inst_10B47580","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_10B47580","objectId":{"name":"obj_martelo","path":"objects/obj_martelo/obj_martelo.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":736.0,"y":608.0,},
+      ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
+        {"$GMRSpriteGraphic":"v1","%Name":"graphic_D1179B5","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_D1179B5","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":4.5,"scaleY":4.5,"spriteId":{"name":"spr_mercante","path":"sprites/spr_mercante/spr_mercante.yy",},"x":480.0,"y":-32.0,},
+        {"$GMRSpriteGraphic":"v1","%Name":"graphic_58B14116","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_58B14116","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":10.5,"scaleY":1.5,"spriteId":{"name":"spr_tapete","path":"sprites/spr_tapete/spr_tapete.yy",},"x":320.0,"y":224.0,},
+      ],"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_1","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rm_loja",
   "parent":{
@@ -27,10 +51,10 @@
   "resourceType":"GMRoom",
   "resourceVersion":"2.0",
   "roomSettings":{
-    "Height":768,
+    "Height":720,
     "inheritRoomSettings":false,
     "persistent":false,
-    "Width":1366,
+    "Width":1280,
   },
   "sequenceId":null,
   "views":[
