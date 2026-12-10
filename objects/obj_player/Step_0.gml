@@ -29,7 +29,14 @@ if (_s){
 	move_and_collide(0, vel, global.colide)
 }
 
-
+if (global.armas == 3)
+{
+	sprite_index = spr_player_2
+}
+else
+{
+	sprite_index = spr_player
+}
 	speed = lerp(speed, 0, lerrp)
 
 //move_and_collide(velh, velv, global.colide)

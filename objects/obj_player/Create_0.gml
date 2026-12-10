@@ -4,3 +4,4 @@ velh = 0
 toque = false
 lerrp = 0.06
 xscale = image_xscale
+flecha = false
