@@ -8,5 +8,5 @@ if (global.armas == 3 and flecha == false)
 {
 	flecha = true
 	instance_create_layer(x, y, "Instances", obj_flecha)
-	alarm[0] = 30
+	alarm[0] = 60
 }

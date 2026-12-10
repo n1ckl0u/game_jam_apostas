@@ -12,3 +12,8 @@ if (global.armas == 1){
 else{
 	instance_destroy()
 }
+if (global.martelo_maior == true and aumentou == false){
+	image_xscale += 0.3
+	image_yscale += 0.3
+	aumentou = true
+}

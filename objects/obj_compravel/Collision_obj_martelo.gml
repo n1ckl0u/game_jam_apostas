@@ -9,5 +9,5 @@ if (global.vida >= custo){
 		global.martelo_maior = true
 	}
 	global.vida -= custo
+	instance_destroy()
 }
-	
