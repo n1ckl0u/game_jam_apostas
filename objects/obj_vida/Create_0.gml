@@ -1,0 +1,1 @@
+hp = global.boss_hp

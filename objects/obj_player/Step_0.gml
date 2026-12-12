@@ -38,5 +38,35 @@ else
 	sprite_index = spr_player
 }
 	speed = lerp(speed, 0, lerrp)
-
+if (global.vida <= 0 and p == false){
+	morto = true
+	p = true
+}
 //move_and_collide(velh, velv, global.colide)
+//if (global.vida <= 0)
+//{
+//	image_angle += 0.1
+//	image_alpha -= 0.1
+//	alarm[4] = 60
+//}
+if (morto == true){
+	alarm[4] = 60
+	morto = false
+}
+if (global.vida <= 0){
+	image_alpha -= 0.1
+}
+if (image_alpha <= 0){
+	global.vida = 100
+}
+if (global.forca == true){
+	image_blend = c_yellow
+}
+else
+{
+	image_blend = c_white
+}
+if (room == rm_loja2)
+{
+	global.checkpoint = true
+}

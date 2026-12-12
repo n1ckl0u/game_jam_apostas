@@ -11,6 +11,11 @@
     {"name":"inst_63861EAA","path":"rooms/rm_loja/rm_loja.yy",},
     {"name":"inst_86EB01","path":"rooms/rm_loja/rm_loja.yy",},
     {"name":"inst_10B47580","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_44269C40","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_541B60EE","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_53221C0F","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_3EFBBAF6","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_79478FD","path":"rooms/rm_loja/rm_loja.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -31,6 +36,13 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":896.0,"y":256.0,},
         {"$GMRInstance":"v4","%Name":"inst_86EB01","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_86EB01","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.5,"scaleY":3.5,"x":608.0,"y":576.0,},
         {"$GMRInstance":"v4","%Name":"inst_10B47580","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_10B47580","objectId":{"name":"obj_martelo","path":"objects/obj_martelo/obj_martelo.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":736.0,"y":608.0,},
+        {"$GMRInstance":"v4","%Name":"inst_44269C40","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_44269C40","objectId":{"name":"obj_parede","path":"objects/obj_parede/obj_parede.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.0,"x":-32.0,"y":352.0,},
+        {"$GMRInstance":"v4","%Name":"inst_541B60EE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_541B60EE","objectId":{"name":"obj_parede","path":"objects/obj_parede/obj_parede.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":20.5,"scaleY":1.0,"x":624.0,"y":-32.0,},
+        {"$GMRInstance":"v4","%Name":"inst_53221C0F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_53221C0F","objectId":{"name":"obj_parede","path":"objects/obj_parede/obj_parede.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":20.5,"scaleY":1.0,"x":640.0,"y":752.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3EFBBAF6","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3EFBBAF6","objectId":{"name":"obj_quebrado","path":"objects/obj_quebrado/obj_quebrado.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":4.5,"scaleY":12.0,"x":992.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_79478FD","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_79478FD","objectId":{"name":"obj_porta","path":"objects/obj_porta/obj_porta.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_porta","path":"objects/obj_porta/obj_porta.yy",},"propertyId":{"name":"destino","path":"objects/obj_porta/obj_porta.yy",},"resource":{"name":"rm_dungeon4","path":"rooms/rm_dungeon4/rm_dungeon4.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"rm_dungeon4",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":12.0,"x":1312.0,"y":352.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_D1179B5","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_D1179B5","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":4.5,"scaleY":4.5,"spriteId":{"name":"spr_mercante","path":"sprites/spr_mercante/spr_mercante.yy",},"x":480.0,"y":-32.0,},

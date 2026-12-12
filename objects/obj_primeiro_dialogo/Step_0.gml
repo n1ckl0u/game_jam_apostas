@@ -5,11 +5,11 @@ if (mensagem == 0){ //primeiro dialogo
 	}
 	if (fala == 2)
 	{
-		dialogo = "this is my impossible dungeon"
+		dialogo = "this is my impossible dungeon  [press space]"
 	}
 	if (fala == 3)
 	{
-		dialogo = "to start here is a hammer"
+		dialogo = "to start here is a hammer  [press space]"
 	
 	}
 	if (fala == 4)
@@ -35,10 +35,15 @@ if (mensagem == 2){ //terceiro dialogo
 		dialogo = "you have compleated the dungeo... [press space]"
 	}
 	if (fala == 2){
-		dialogo = "wait a second..."
+		dialogo = "wait a second...  [press space]"
 	}
 	if (fala == 3){
 		dialogo = "what is that wall?"
 	}
 	
 }
+
+if (mensagem == 3){ //quarto dialogo
+	dialogo = "press the numbers to choose your weapon"
+}
+
