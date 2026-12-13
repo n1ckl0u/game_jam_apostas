@@ -16,3 +16,4 @@ if (global.boss_hp <= 0){
 	instance_create_layer(x, y, layer, obj_efeito)
 	instance_destroy()
 }
+point_direction(x, y, obj_player.x,  obj_player.y)

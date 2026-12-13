@@ -9,6 +9,7 @@ if (global.forca == true){
 			global.forca = false
 			instance_create_layer(x, y, layer, obj_efeito)
 			alarm[2] = 60
+			show_debug_message(global.boss_hp)
 		}
 	}
 }

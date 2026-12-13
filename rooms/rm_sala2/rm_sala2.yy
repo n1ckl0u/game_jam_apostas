@@ -7,7 +7,6 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_43E580C5","path":"rooms/rm_sala2/rm_sala2.yy",},
-    {"name":"inst_32B326B","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_595BDC91","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_54BE68C9","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_4A7EE646","path":"rooms/rm_sala2/rm_sala2.yy",},
@@ -15,6 +14,7 @@
     {"name":"inst_222206D2","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_57856863","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_7E78D490","path":"rooms/rm_sala2/rm_sala2.yy",},
+    {"name":"inst_1E008059","path":"rooms/rm_sala2/rm_sala2.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -23,7 +23,6 @@
         {"$GMRInstance":"v4","%Name":"inst_43E580C5","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_43E580C5","objectId":{"name":"obj_porta","path":"objects/obj_porta/obj_porta.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_porta","path":"objects/obj_porta/obj_porta.yy",},"propertyId":{"name":"destino","path":"objects/obj_porta/obj_porta.yy",},"resource":{"name":"rm_inicio","path":"rooms/rm_inicio/rm_inicio.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"rm_inicio",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.5,"x":-32.0,"y":368.0,},
-        {"$GMRInstance":"v4","%Name":"inst_32B326B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_32B326B","objectId":{"name":"obj_martelo","path":"objects/obj_martelo/obj_martelo.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":1.0,"x":176.0,"y":256.0,},
         {"$GMRInstance":"v4","%Name":"inst_595BDC91","colour":4279835135,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_595BDC91","objectId":{"name":"obj_inimigo1","path":"objects/obj_inimigo1/obj_inimigo1.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":704.0,"y":288.0,},
         {"$GMRInstance":"v4","%Name":"inst_54BE68C9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_54BE68C9","objectId":{"name":"obj_primeiro_dialogo","path":"objects/obj_primeiro_dialogo/obj_primeiro_dialogo.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_primeiro_dialogo","path":"objects/obj_primeiro_dialogo/obj_primeiro_dialogo.yy",},"propertyId":{"name":"mensagem","path":"objects/obj_primeiro_dialogo/obj_primeiro_dialogo.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1",},
@@ -34,6 +33,7 @@
         {"$GMRInstance":"v4","%Name":"inst_57856863","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_57856863","objectId":{"name":"obj_porta","path":"objects/obj_porta/obj_porta.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_porta","path":"objects/obj_porta/obj_porta.yy",},"propertyId":{"name":"destino","path":"objects/obj_porta/obj_porta.yy",},"resource":{"name":"rm_sala3","path":"rooms/rm_sala3/rm_sala3.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"rm_sala3",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":13.5,"x":1312.0,"y":368.0,},
+        {"$GMRInstance":"v4","%Name":"inst_1E008059","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1E008059","objectId":{"name":"obj_martelo","path":"objects/obj_martelo/obj_martelo.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":256.0,"y":288.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

@@ -38,8 +38,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_porta",
-    "path":"sprites/spr_porta/spr_porta.yy",
+    "name":"spr_inimigo1",
+    "path":"sprites/spr_inimigo1/spr_inimigo1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

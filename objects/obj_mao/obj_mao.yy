@@ -40,8 +40,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_maos",
-    "path":"sprites/spr_maos/spr_maos.yy",
+    "name":"spr_mao",
+    "path":"sprites/spr_mao/spr_mao.yy",
   },
   "spriteMaskId":null,
   "visible":true,
